@@ -1,0 +1,885 @@
+﻿<!-- Loading Screen -->
+    <div class="loader" id="loader">
+        <div class="loader-ring"></div>
+        <div class="loader-text">INITIALIZING COSMOS</div>
+    </div>
+
+    <!-- Progress Bar -->
+    <div class="progress-bar" id="progressBar"></div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Theme Toggle -->
+    <div class="theme-toggle magnetic-element" id="themeToggle" onclick="toggleTheme()">
+        <div class="toggle-icon" id="toggleIcon">🌙</div>
+        <div class="toggle-glow"></div>
+    </div>
+
+    <!-- Background Elements -->
+    <div class="ambient-bg"></div>
+    <div class="particles-container" id="particles"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo magnetic-element" onclick="navigateTo('home')">
+                <span>🚀</span>
+                <span>ASTROPHILE</span>
+            </div>
+            
+            <ul class="desktop-nav">
+                <li><a class="nav-link magnetic-element active" data-page="home" onclick="navigateTo('home')">Home</a></li>
+                <li><a class="nav-link magnetic-element" data-page="explore" onclick="navigateTo('explore')">Explore</a></li>
+                <li><a class="nav-link magnetic-element" data-page="articles" onclick="navigateTo('articles')">Articles</a></li>
+                <li><a class="nav-link magnetic-element" data-page="games" onclick="navigateTo('games')">Games</a></li>
+            </ul>
+
+            <div class="hamburger magnetic-element" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a class="mobile-link" onclick="navigateTo('home')">Home</a>
+        <a class="mobile-link" onclick="navigateTo('explore')">Explore</a>
+        <a class="mobile-link" onclick="navigateTo('articles')">Articles</a>
+        <a class="mobile-link" onclick="navigateTo('games')">Games</a>
+    </div>
+
+    <!-- HOME PAGE -->
+    <div id="home" class="page active">
+        <section class="hero">
+            <div class="hero-bg-text">COSMOS</div>
+            
+            <div class="floating-orbs">
+                <div class="orb orb-1"></div>
+                <div class="orb orb-2"></div>
+            </div>
+
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span></span>
+                    <span>System Online</span>
+                </div>
+                
+                <h1 class="glitch" data-text="BEYOND THE STARS">BEYOND THE STARS</h1>
+                
+                <p class="hero-subtitle scramble-text" data-text="Journey through the infinite cosmos with cutting-edge exploration technology">
+                    Journey through the infinite cosmos with cutting-edge exploration technology
+                </p>
+                
+                <div class="hero-buttons">
+                    <button class="magnetic-btn" onclick="navigateTo('explore')">Begin Journey →</button>
+                    <button class="magnetic-btn" style="background: transparent; border: 2px solid white;" onclick="navigateTo('games')">Play Games 🎮</button>
+                </div>
+
+                <div class="hero-kpis reveal">
+                    <div class="info-chip">
+                        <span class="info-chip-label">Mission Uptime</span>
+                        <strong>99.98%</strong>
+                        <p>Always-on telemetry for missions, observatories, and orbital traffic.</p>
+                    </div>
+                    <div class="info-chip">
+                        <span class="info-chip-label">Objects Tracked</span>
+                        <strong>32,000+</strong>
+                        <p>Satellites, probes, debris fields, and cataloged near-Earth bodies.</p>
+                    </div>
+                    <div class="info-chip">
+                        <span class="info-chip-label">Next Viewing Window</span>
+                        <strong>06:42 UTC</strong>
+                        <p>Prime conditions for moonwatching, ISS passes, and horizon scans.</p>
+                    </div>
+                </div>
+
+                <div class="hero-marquee reveal">
+                    <span>Deep-space telemetry online</span>
+                    <span>Planetary archive expanded</span>
+                    <span>Interactive observatory live</span>
+                    <span>New weekly discovery briefs</span>
+                </div>
+
+                <button class="scroll-cue magnetic-element" onclick="navigateTo('explore')">Dive into the solar system ↓</button>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="section-header reveal">
+                <div class="section-label">Live Data</div>
+                <h2 class="section-title">Space Today</h2>
+            </div>
+            
+            <div class="grid">
+                <div class="tilt-card reveal">
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <span class="card-icon">🛰️</span>
+                        <h3>ISS Tracker</h3>
+                        <p>Currently orbiting at <strong style="color: var(--cosmic-blue);">27,600 km/h</strong> at an altitude of 408km. The station completes 16 orbits per day.</p>
+                        <div style="margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--border-color); display: flex; justify-content: space-between; font-size: 0.9rem;">
+                            <span>Crew: 7</span>
+                            <span>Expedition 72</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tilt-card reveal">
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <span class="card-icon">☀️</span>
+                        <h3>Solar Activity</h3>
+                        <p>Solar Cycle 25 approaching maximum. Current sunspot count: <strong style="color: var(--solar-gold);">128</strong>. Geomagnetic storm watch in effect.</p>
+                        <div style="margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--border-color); display: flex; justify-content: space-between; font-size: 0.9rem;">
+                            <span>Flux: 165 sfu</span>
+                            <span>Kp Index: 4</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tilt-card reveal">
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <span class="card-icon">🚀</span>
+                        <h3>Launch Schedule</h3>
+                        <p>Next: SpaceX Falcon 9 - Starlink Group 6-37. Window: <strong style="color: var(--mars-red);">Dec 15, 8:30 PM EST</strong>. Weather: 85% GO.</p>
+                        <div style="margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--border-color); display: flex; justify-content: space-between; font-size: 0.9rem;">
+                            <span>Pad: 39A</span>
+                            <span>KSC, Florida</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="feature-shell reveal">
+                <div class="feature-grid">
+                    <div class="feature-panel feature-panel-large">
+                        <div class="panel-heading">
+                            <div>
+                                <div class="panel-eyebrow">Mission Control</div>
+                                <h3>Tonight's Observation Deck</h3>
+                            </div>
+                            <div class="status-pill">Synced Live</div>
+                        </div>
+                        <p class="panel-copy">A quick briefing lane for launches, sky events, and deep-space operations so visitors immediately understand what matters right now.</p>
+
+                        <div class="signal-list">
+                            <div class="signal-item">
+                                <span class="signal-dot"></span>
+                                <div>
+                                    <strong>ISS Evening Pass</strong>
+                                    <p>Visible low in the western sky for 6 minutes with excellent naked-eye brightness.</p>
+                                </div>
+                            </div>
+                            <div class="signal-item">
+                                <span class="signal-dot signal-dot-alt"></span>
+                                <div>
+                                    <strong>Moon Phase Brief</strong>
+                                    <p>Waxing gibbous light boosts crater detail along the terminator for casual observers.</p>
+                                </div>
+                            </div>
+                            <div class="signal-item">
+                                <span class="signal-dot signal-dot-gold"></span>
+                                <div>
+                                    <strong>Solar Weather Watch</strong>
+                                    <p>Moderate geomagnetic conditions may enhance auroral visibility at high latitudes.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="feature-column">
+                        <div class="feature-panel">
+                            <div class="panel-eyebrow">Observatories</div>
+                            <h3>Active Eyes on the Sky</h3>
+                            <div class="mini-metric-grid">
+                                <div class="mini-metric">
+                                    <span>JWST</span>
+                                    <strong>Infrared Deep Field</strong>
+                                </div>
+                                <div class="mini-metric">
+                                    <span>Hubble</span>
+                                    <strong>Star-forming Regions</strong>
+                                </div>
+                                <div class="mini-metric">
+                                    <span>Chandra</span>
+                                    <strong>X-ray Cluster Survey</strong>
+                                </div>
+                                <div class="mini-metric">
+                                    <span>Roman</span>
+                                    <strong>Prep & Calibration</strong>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="feature-panel">
+                            <div class="panel-eyebrow">Quick Scan</div>
+                            <h3>Signal Highlights</h3>
+                            <div class="detail-list">
+                                <div class="detail-row">
+                                    <span>Visibility</span>
+                                    <strong>Excellent</strong>
+                                </div>
+                                <div class="detail-row">
+                                    <span>Moon Illumination</span>
+                                    <strong>74%</strong>
+                                </div>
+                                <div class="detail-row">
+                                    <span>Deep-sky Priority</span>
+                                    <strong>Orion & Taurus</strong>
+                                </div>
+                                <div class="detail-row">
+                                    <span>Recommended Gear</span>
+                                    <strong>10x50 binoculars</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" style="background: rgba(255,255,255,0.02); border-radius: 40px; margin-bottom: 5rem;">
+            <div class="section-header reveal">
+                <div class="section-label">Statistics</div>
+                <h2 class="section-title">Cosmic Scale</h2>
+            </div>
+            
+            <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));">
+                <div class="tilt-card reveal" style="text-align: center;">
+                    <div class="card-content">
+                        <div style="font-size: 3rem; font-weight: 800; background: linear-gradient(135deg, var(--cosmic-blue), var(--mars-red)); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">93 Billion</div>
+                        <p>Light-years in diameter of the observable universe</p>
+                    </div>
+                </div>
+                
+                <div class="tilt-card reveal" style="text-align: center;">
+                    <div class="card-content">
+                        <div style="font-size: 3rem; font-weight: 800; background: linear-gradient(135deg, var(--solar-gold), var(--mars-red)); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">2 Trillion</div>
+                        <p>Galaxies estimated to exist in the observable universe</p>
+                    </div>
+                </div>
+                
+                <div class="tilt-card reveal" style="text-align: center;">
+                    <div class="card-content">
+                        <div style="font-size: 3rem; font-weight: 800; background: linear-gradient(135deg, var(--cosmic-blue), #fff); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">5,500+</div>
+                        <p>Exoplanets discovered and confirmed to date</p>
+                    </div>
+                </div>
+                
+                <div class="tilt-card reveal" style="text-align: center;">
+                    <div class="card-content">
+                        <div style="font-size: 3rem; font-weight: 800; background: linear-gradient(135deg, #fff, var(--mars-red)); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">13.8 Billion</div>
+                        <p>Years since the Big Bang - Age of the universe</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- EXPLORE PAGE -->
+    <div id="explore" class="page">
+        <section class="section">
+            <div class="section-header reveal">
+                <div class="section-label">Solar System</div>
+                <h2 class="section-title">Planetary Data</h2>
+            </div>
+            
+            <div class="grid">
+                <!-- Mercury -->
+                <div class="tilt-card reveal">
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <span class="card-icon">☿️</span>
+                        <h3>Mercury</h3>
+                        <p>The smallest planet, closest to the Sun. Extreme temperature variations from -173°C to 427°C.</p>
+                        <div style="margin-top: 1.5rem; display: grid; gap: 0.8rem; font-size: 0.9rem;">
+                            <div style="display: flex; justify-content: space-between; border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem;">
+                                <span style="opacity: 0.6;">Distance</span>
+                                <span style="color: var(--cosmic-blue);">57.9 million km</span>
+                            </div>
+                            <div style="display: flex; justify-content: space-between; border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem;">
+                                <span style="opacity: 0.6;">Day Length</span>
+                                <span style="color: var(--solar-gold);">58.6 Earth days</span>
+                            </div>
+                            <div style="display: flex; justify-content: space-between;">
+                                <span style="opacity: 0.6;">Moons</span>
+                                <span>0</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Venus -->
+                <div class="tilt-card reveal">
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <span class="card-icon">♀️</span>
+                        <h3>Venus</h3>
+                        <p>Hottest planet with thick toxic atmosphere. Surface pressure 92x Earth. Rotates backwards.</p>
+                        <div style="margin-top: 1.5rem; display: grid; gap: 0.8rem; font-size: 0.9rem;">
+                            <div style="display: flex; justify-content: space-between; border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem;">
+                                <span style="opacity: 0.6;">Distance</span>
+                                <span style="color: var(--cosmic-blue);">108.2 million km</span>
+                            </div>
+                            <div style="display: flex; justify-content: space-between; border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem;">
+                                <span style="opacity: 0.6;">Day Length</span>
+                                <span style="color: var(--solar-gold);">243 Earth days</span>
+                            </div>
+                            <div style="display: flex; justify-content: space-between;">
+                                <span style="opacity: 0.6;">Moons</span>
+                                <span>0</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Earth -->
+                <div class="tilt-card reveal">
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <span class="card-icon">🌍</span>
+                        <h3>Earth</h3>
+                        <p>Our home. Only known planet to support life. 71% surface water. Protective magnetic field.</p>
+                        <div style="margin-top: 1.5rem; display: grid; gap: 0.8rem; font-size: 0.9rem;">
+                            <div style="display: flex; justify-content: space-between; border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem;">
+                                <span style="opacity: 0.6;">Distance</span>
+                                <span style="color: var(--cosmic-blue);">149.6 million km</span>
+                            </div>
+                            <div style="display: flex; justify-content: space-between; border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem;">
+                                <span style="opacity: 0.6;">Day Length</span>
+                                <span style="color: var(--solar-gold);">23.9 hours</span>
+                            </div>
+                            <div style="display: flex; justify-content: space-between;">
+                                <span style="opacity: 0.6;">Moons</span>
+                                <span>1 (The Moon)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mars -->
+                <div class="tilt-card reveal">
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <span class="card-icon">🔴</span>
+                        <h3>Mars</h3>
+                        <p>The Red Planet. Olympus Mons (largest volcano). Home to Perseverance & Curiosity rovers.</p>
+                        <div style="margin-top: 1.5rem; display: grid; gap: 0.8rem; font-size: 0.9rem;">
+                            <div style="display: flex; justify-content: space-between; border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem;">
+                                <span style="opacity: 0.6;">Distance</span>
+                                <span style="color: var(--cosmic-blue);">227.9 million km</span>
+                            </div>
+                            <div style="display: flex; justify-content: space-between; border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem;">
+                                <span style="opacity: 0.6;">Day Length</span>
+                                <span style="color: var(--solar-gold);">24h 37m</span>
+                            </div>
+                            <div style="display: flex; justify-content: space-between;">
+                                <span style="opacity: 0.6;">Moons</span>
+                                <span>2 (Phobos, Deimos)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Jupiter -->
+                <div class="tilt-card reveal">
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <span class="card-icon">🟠</span>
+                        <h3>Jupiter</h3>
+                        <p>Largest planet. Mass 2.5x all others combined. Great Red Spot storm raging for centuries.</p>
+                        <div style="margin-top: 1.5rem; display: grid; gap: 0.8rem; font-size: 0.9rem;">
+                            <div style="display: flex; justify-content: space-between; border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem;">
+                                <span style="opacity: 0.6;">Distance</span>
+                                <span style="color: var(--cosmic-blue);">778.5 million km</span>
+                            </div>
+                            <div style="display: flex; justify-content: space-between; border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem;">
+                                <span style="opacity: 0.6;">Day Length</span>
+                                <span style="color: var(--solar-gold);">9.9 hours</span>
+                            </div>
+                            <div style="display: flex; justify-content: space-between;">
+                                <span style="opacity: 0.6;">Moons</span>
+                                <span style="color: var(--solar-gold);">95 confirmed</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Saturn -->
+                <div class="tilt-card reveal">
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <span class="card-icon">🪐</span>
+                        <h3>Saturn</h3>
+                        <p>Famous ring system. Less dense than water. 146 moons including Titan with thick atmosphere.</p>
+                        <div style="margin-top: 1.5rem; display: grid; gap: 0.8rem; font-size: 0.9rem;">
+                            <div style="display: flex; justify-content: space-between; border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem;">
+                                <span style="opacity: 0.6;">Distance</span>
+                                <span style="color: var(--cosmic-blue);">1.4 billion km</span>
+                            </div>
+                            <div style="display: flex; justify-content: space-between; border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem;">
+                                <span style="opacity: 0.6;">Day Length</span>
+                                <span style="color: var(--solar-gold);">10.7 hours</span>
+                            </div>
+                            <div style="display: flex; justify-content: space-between;">
+                                <span style="opacity: 0.6;">Moons</span>
+                                <span style="color: var(--solar-gold);">146 confirmed</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Uranus -->
+                <div class="tilt-card reveal">
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <span class="card-icon">🧊</span>
+                        <h3>Uranus</h3>
+                        <p>Ice giant rotating on its side at 98° tilt. Extreme seasons lasting 21 years each.</p>
+                        <div style="margin-top: 1.5rem; display: grid; gap: 0.8rem; font-size: 0.9rem;">
+                            <div style="display: flex; justify-content: space-between; border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem;">
+                                <span style="opacity: 0.6;">Distance</span>
+                                <span style="color: var(--cosmic-blue);">2.9 billion km</span>
+                            </div>
+                            <div style="display: flex; justify-content: space-between; border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem;">
+                                <span style="opacity: 0.6;">Day Length</span>
+                                <span style="color: var(--solar-gold);">17.2 hours</span>
+                            </div>
+                            <div style="display: flex; justify-content: space-between;">
+                                <span style="opacity: 0.6;">Moons</span>
+                                <span>27</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Neptune -->
+                <div class="tilt-card reveal">
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <span class="card-icon">🔵</span>
+                        <h3>Neptune</h3>
+                        <p>Windiest planet (2,100 km/h). Deep blue from methane. Diamond rain in interior.</p>
+                        <div style="margin-top: 1.5rem; display: grid; gap: 0.8rem; font-size: 0.9rem;">
+                            <div style="display: flex; justify-content: space-between; border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem;">
+                                <span style="opacity: 0.6;">Distance</span>
+                                <span style="color: var(--cosmic-blue);">4.5 billion km</span>
+                            </div>
+                            <div style="display: flex; justify-content: space-between; border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem;">
+                                <span style="opacity: 0.6;">Day Length</span>
+                                <span style="color: var(--solar-gold);">16.1 hours</span>
+                            </div>
+                            <div style="display: flex; justify-content: space-between;">
+                                <span style="opacity: 0.6;">Moons</span>
+                                <span>16 (Triton largest)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pluto -->
+                <div class="tilt-card reveal">
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <span class="card-icon">🌑</span>
+                        <h3>Pluto (Dwarf)</h3>
+                        <p>Heart-shaped glacier of nitrogen ice. Binary system with Charon. New Horizons visited 2015.</p>
+                        <div style="margin-top: 1.5rem; display: grid; gap: 0.8rem; font-size: 0.9rem;">
+                            <div style="display: flex; justify-content: space-between; border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem;">
+                                <span style="opacity: 0.6;">Distance</span>
+                                <span style="color: var(--cosmic-blue);">5.9 billion km</span>
+                            </div>
+                            <div style="display: flex; justify-content: space-between; border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem;">
+                                <span style="opacity: 0.6;">Day Length</span>
+                                <span style="color: var(--solar-gold);">153.3 hours</span>
+                            </div>
+                            <div style="display: flex; justify-content: space-between;">
+                                <span style="opacity: 0.6;">Moons</span>
+                                <span>5</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="section-header reveal">
+                <div class="section-label">Mission Corridors</div>
+                <h2 class="section-title">Exploration Pathways</h2>
+            </div>
+
+            <div class="feature-grid feature-grid-3">
+                <article class="feature-panel reveal">
+                    <div class="panel-eyebrow">Inner System</div>
+                    <h3>Lunar & Mars Logistics</h3>
+                    <p class="panel-copy">The near-future corridor centers on sustained lunar presence, precision landing systems, and Mars sample return architecture.</p>
+                    <div class="detail-list">
+                        <div class="detail-row">
+                            <span>Artemis</span>
+                            <strong>Gateway + surface ops</strong>
+                        </div>
+                        <div class="detail-row">
+                            <span>CLPS</span>
+                            <strong>Commercial lunar payloads</strong>
+                        </div>
+                        <div class="detail-row">
+                            <span>Mars</span>
+                            <strong>Sample caching and return</strong>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="feature-panel reveal">
+                    <div class="panel-eyebrow">Outer System</div>
+                    <h3>Ice Giant Priorities</h3>
+                    <p class="panel-copy">Scientists are pushing for dedicated orbiters and probes to answer long-standing questions about Uranus, Neptune, and ocean worlds.</p>
+                    <div class="detail-list">
+                        <div class="detail-row">
+                            <span>Europa</span>
+                            <strong>Ocean chemistry</strong>
+                        </div>
+                        <div class="detail-row">
+                            <span>Titan</span>
+                            <strong>Dragonfly rotorcraft</strong>
+                        </div>
+                        <div class="detail-row">
+                            <span>Uranus</span>
+                            <strong>Flagship interest rising</strong>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="feature-panel reveal">
+                    <div class="panel-eyebrow">Deep Space</div>
+                    <h3>Interstellar Ambitions</h3>
+                    <p class="panel-copy">Future concepts focus on autonomous navigation, laser propulsion ideas, and ever-fainter instruments for the early universe.</p>
+                    <div class="detail-list">
+                        <div class="detail-row">
+                            <span>Voyagers</span>
+                            <strong>Still returning data</strong>
+                        </div>
+                        <div class="detail-row">
+                            <span>Future Probes</span>
+                            <strong>Miniaturized payloads</strong>
+                        </div>
+                        <div class="detail-row">
+                            <span>Goal</span>
+                            <strong>Faster outer-boundary reach</strong>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </div>
+
+    <!-- ARTICLES PAGE -->
+    <div id="articles" class="page">
+        <section class="section">
+            <div class="section-header reveal">
+                <div class="section-label">Knowledge Base</div>
+                <h2 class="section-title">Space Encyclopedia</h2>
+            </div>
+            
+            <div class="grid">
+                <article class="tilt-card reveal" style="grid-column: span 2;">
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <span class="article-tag" style="border: 1px solid var(--cosmic-blue); color: var(--cosmic-blue);">MISSION UPDATE</span>
+                        <h3 style="font-size: 1.8rem; margin: 1rem 0;">Artemis Program: Humanity's Return to the Moon</h3>
+                        <p style="margin-bottom: 1rem;">NASA's Artemis program aims to land the first woman and person of color on the Moon by 2026. Artemis I (Nov 2022) was a successful uncrewed test. Artemis II launches September 2025 with four astronauts.</p>
+                        <p>The program will establish sustainable presence on the Moon, including the Lunar Gateway space station, to prepare for Mars missions.</p>
+                        <button class="magnetic-btn" style="margin-top: 1.5rem;" onclick="readArticle('artemis')">Read Full Brief</button>
+                    </div>
+                </article>
+
+                <article class="tilt-card reveal">
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <span class="article-tag" style="border: 1px solid var(--mars-red); color: var(--mars-red);">DISCOVERY</span>
+                        <h3>James Webb's First Year</h3>
+                        <p>JWST detected CO2 on WASP-39b, captured Earendel (furthest star), and found early galaxies from 300 million years after Big Bang.</p>
+                        <button class="magnetic-btn" style="margin-top: 1rem;" onclick="readArticle('jwst')">Explore</button>
+                    </div>
+                </article>
+
+                <article class="tilt-card reveal">
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <span class="article-tag" style="border: 1px solid var(--solar-gold); color: var(--solar-gold);">ROVER STATUS</span>
+                        <h3>Mars 2024 Update</h3>
+                        <p>Perseverance has cached 23 samples and completed 1,050+ sols. Ingenuity helicopter exceeded expectations with 72 flights.</p>
+                        <button class="magnetic-btn" style="margin-top: 1rem;" onclick="readArticle('mars')">Details</button>
+                    </div>
+                </article>
+
+                <article class="tilt-card reveal">
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <span class="article-tag" style="border: 1px solid #00ff88; color: #00ff88;">ASTROPHYSICS</span>
+                        <h3>Gravitational Waves</h3>
+                        <p>LIGO detected 90+ events since 2015, including neutron star-black hole mergers. LISA mission launches 2030s.</p>
+                    </div>
+                </article>
+
+                <article class="tilt-card reveal">
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <span class="article-tag" style="border: 1px solid #9f7aea; color: #9f7aea;">EXOPLANETS</span>
+                        <h3>Search for Life</h3>
+                        <p>K2-18b shows potential biosignatures including DMS. Proxima Centauri b remains nearest potentially habitable world.</p>
+                    </div>
+                </article>
+
+                <article class="tilt-card reveal">
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <span class="article-tag" style="border: 1px solid #ff6b6b; color: #ff6b6b;">DEEP SPACE</span>
+                        <h3>Voyager Status</h3>
+                        <p>Voyager 1 is 24.5 billion km from Earth in interstellar space. Both probes still transmit data after 47 years.</p>
+                    </div>
+                </article>
+
+                <article class="tilt-card reveal">
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <span class="article-tag" style="border: 1px solid white; color: white;">COMMERCIAL</span>
+                        <h3>Starship Progress</h3>
+                        <p>SpaceX IFT-6 achieved successful booster return. 121m tall rocket aims for lunar landings and Mars colonization.</p>
+                    </div>
+                </article>
+
+                <article class="tilt-card reveal">
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <span class="article-tag" style="border: 1px solid crimson; color: crimson;">GLOBAL</span>
+                        <h3>China's Tiangong</h3>
+                        <p>Chang'e-6 returned samples from lunar far side (2024). Crewed lunar landing planned by 2030.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section" style="background: rgba(255,255,255,0.02); border-radius: 40px; margin-bottom: 5rem;">
+            <div class="section-header reveal">
+                <div class="section-label">Reference</div>
+                <h2 class="section-title">Quick Facts</h2>
+            </div>
+            
+            <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem;">
+                <div class="tilt-card reveal" style="padding: 1.5rem;">
+                    <h4 style="color: var(--cosmic-blue); margin-bottom: 0.5rem;">Speed of Light</h4>
+                    <p style="margin: 0; font-size: 0.9rem;">299,792,458 m/s. Takes 8 min 20 sec to reach Earth from Sun.</p>
+                </div>
+                
+                <div class="tilt-card reveal" style="padding: 1.5rem;">
+                    <h4 style="color: var(--mars-red); margin-bottom: 0.5rem;">Nearest Star</h4>
+                    <p style="margin: 0; font-size: 0.9rem;">Proxima Centauri: 4.24 light-years. Red dwarf with habitable planet.</p>
+                </div>
+                
+                <div class="tilt-card reveal" style="padding: 1.5rem;">
+                    <h4 style="color: var(--solar-gold); margin-bottom: 0.5rem;">Observable Universe</h4>
+                    <p style="margin: 0; font-size: 0.9rem;">93 billion light-years diameter. Contains 2 trillion galaxies.</p>
+                </div>
+                
+                <div class="tilt-card reveal" style="padding: 1.5rem;">
+                    <h4 style="color: #00ff88; margin-bottom: 0.5rem;">ISS</h4>
+                    <p style="margin: 0; font-size: 0.9rem;">Orbits at 408km. Cost $150 billion. Occupied since Nov 2000.</p>
+                </div>
+                
+                <div class="tilt-card reveal" style="padding: 1.5rem;">
+                    <h4 style="color: #ff6b6b; margin-bottom: 0.5rem;">Largest Star</h4>
+                    <p style="margin: 0; font-size: 0.9rem;">UY Scuti: 1,700x solar radii. Would engulf Saturn if in our system.</p>
+                </div>
+                
+                <div class="tilt-card reveal" style="padding: 1.5rem;">
+                    <h4 style="color: #9f7aea; margin-bottom: 0.5rem;">CMB</h4>
+                    <p style="margin: 0; font-size: 0.9rem;">Cosmic Microwave Background: 2.725K. Oldest light in universe.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="section-header reveal">
+                <div class="section-label">Timeline</div>
+                <h2 class="section-title">Mission Milestones</h2>
+            </div>
+
+            <div class="timeline-grid">
+                <div class="timeline-card reveal">
+                    <span class="timeline-year">2022</span>
+                    <h3>Artemis I</h3>
+                    <p>Orion completed its uncrewed lunar test flight and validated the architecture for future crewed missions.</p>
+                </div>
+                <div class="timeline-card reveal">
+                    <span class="timeline-year">2024</span>
+                    <h3>Chang'e-6 Return</h3>
+                    <p>China delivered far-side lunar samples, deepening the global race for polar science and lunar infrastructure.</p>
+                </div>
+                <div class="timeline-card reveal">
+                    <span class="timeline-year">2025</span>
+                    <h3>Artemis II</h3>
+                    <p>The next major step is a crewed lunar flyby that proves life-support, navigation, and mission operations at scale.</p>
+                </div>
+                <div class="timeline-card reveal">
+                    <span class="timeline-year">2030s</span>
+                    <h3>Next Wave</h3>
+                    <p>LISA, Dragonfly, and new heavy-lift systems point toward a decade defined by richer science and bolder reach.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- GAMES PAGE -->
+    <div id="games" class="page">
+        <section class="section">
+            <div class="section-header reveal">
+                <div class="section-label">Interactive</div>
+                <h2 class="section-title">Cosmic Arcade</h2>
+            </div>
+            
+            <div class="grid">
+                <!-- Quiz Game -->
+                <div class="tilt-card reveal" style="grid-column: span 2;">
+                    <div class="card-content">
+                        <h3 style="font-size: 2rem; margin-bottom: 1rem; color: var(--cosmic-blue);">Trivia Challenge</h3>
+                        <p style="margin-bottom: 2rem;">Test your knowledge with 20 questions covering astronomy, space history, and physics.</p>
+                        
+                        <div id="quizDisplay" style="background: rgba(0,0,0,0.3); padding: 2rem; border-radius: 16px; border: 1px solid var(--border-color);">
+                            <div class="quiz-topbar">
+                                <div class="status-pill">20 Questions</div>
+                                <div class="status-pill status-pill-accent" id="quizScoreBadge">Score 0</div>
+                            </div>
+                            <div class="progress-track quiz-progress">
+                                <div class="progress-fill" id="quizProgressFill"></div>
+                            </div>
+                            <div class="game-meta-row">
+                                <span id="quizStateText">Systems checked. Ready for launch.</span>
+                                <span id="quizQuestionCount">0/20</span>
+                            </div>
+                            <div class="quiz-question" id="questionText">Click Start to begin!</div>
+                            <div class="quiz-options" id="answerButtons">
+                                <button class="magnetic-btn" onclick="startQuiz()" style="grid-column: span 2;">Start Quiz</button>
+                            </div>
+                            <div style="margin-top: 2rem; text-align: center; color: var(--solar-gold);" id="scoreDisplay">High Score: <span id="highScoreDisplay">0</span>/20</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Memory Game -->
+                <div class="tilt-card reveal">
+                    <div class="card-content" style="text-align: center;">
+                        <h3 style="font-size: 1.5rem; margin-bottom: 1rem;">Planetary Memory</h3>
+                        <div class="game-meta-row compact">
+                            <span id="memoryMoves">Moves: 0</span>
+                            <span id="memoryMatches">Matches: 0/8</span>
+                        </div>
+                        <div class="memory-grid" id="memoryGrid"></div>
+                        <div class="game-status" id="memoryStatus">Initialize a new board and match all 8 pairs.</div>
+                        <button class="magnetic-btn" onclick="initMemoryGame()" style="margin-top: 1rem;">New Game</button>
+                    </div>
+                </div>
+
+                <!-- Fact Generator -->
+                <div class="tilt-card reveal" style="grid-column: span 2;">
+                    <div class="card-content" style="text-align: center;">
+                        <h3 style="font-size: 2rem; margin-bottom: 1rem;">Random Space Fact</h3>
+                        <div style="min-height: 150px; display: flex; align-items: center; justify-content: center; background: rgba(0,0,0,0.3); border-radius: 16px; padding: 2rem; margin-bottom: 2rem; border: 1px solid var(--border-color);" id="factDisplay">
+                            <p style="font-size: 1.2rem; font-style: italic;">Click to discover amazing cosmic facts...</p>
+                        </div>
+                        <div class="game-meta-row compact">
+                            <span id="factTag">Observation Log</span>
+                            <span id="factCounter">Fact 0/15</span>
+                        </div>
+                        <button class="magnetic-btn" onclick="generateFact()">Generate Fact</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Modal -->
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <button class="close-modal magnetic-element" onclick="closeModal()">×</button>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer-wrapper">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4 style="font-size: 1.5rem; background: linear-gradient(135deg, var(--cosmic-blue), var(--mars-red)); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">🚀 COSMOS ODYSSEY</h4>
+                <p>Exploring the infinite universe through immersive digital experiences. Join millions of space enthusiasts.</p>
+                
+                <div class="social-grid">
+                    <div class="social-link magnetic-element">🐦</div>
+                    <div class="social-link magnetic-element">📸</div>
+                    <div class="social-link magnetic-element">▶️</div>
+                    <div class="social-link magnetic-element">💬</div>
+                </div>
+                
+                <div class="footer-clock" id="footerClock">00:00:00 UTC</div>
+            </div>
+
+            <div class="footer-section">
+                <h4>Explore</h4>
+                <ul>
+                    <li><a onclick="navigateTo('home')">Home Portal</a></li>
+                    <li><a onclick="navigateTo('explore')">Solar System</a></li>
+                    <li><a onclick="navigateTo('articles')">Space Journal</a></li>
+                    <li><a onclick="navigateTo('games')">Cosmic Arcade</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a>NASA Open Data</a></li>
+                    <li><a>ESA Archives</a></li>
+                    <li><a>SpaceX Updates</a></li>
+                    <li><a>APOD</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section" style="grid-column: span 2;">
+                <div class="newsletter-box">
+                    <h4>Join Newsletter</h4>
+                    <p>Get weekly updates on launches, discoveries, and celestial events.</p>
+                    
+                    <div class="newsletter-input-group">
+                        <input type="email" class="newsletter-input" placeholder="Enter your email..." id="newsletterEmail">
+                        <button class="newsletter-btn magnetic-element" onclick="subscribeNewsletter()">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-bottom-left">
+                <span> 2022. All rights reserved.</span>
+                <span>Made with BY NILESH ❤️ for space</span>
+            </div>
+            
+            <div class="footer-bottom-links">
+                <a>Privacy</a>
+                <a>Terms</a>
+                <a>Cookies</a>
+            </div>
+            
+            <div class="back-to-top magnetic-element" id="backToTop" onclick="scrollToTop()">↑</div>
+        </div>
+
+        <div class="credits-bar">
+            <p>Data: NASA, ESA, SpaceX | Images: JWST, Hubble, Various Agencies</p>
+        </div>
+    </footer>
+
